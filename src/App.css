@@ -1,0 +1,60 @@
+.controls-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #bdc3c7;
+}
+
+.clear-btn {
+  background-color: #e74c3c;
+  margin-left: 10px;
+}
+
+.clear-btn:hover {
+  background-color: #c0392b;
+}
+/* This part makes the boxes line up side-by-side */
+.gantt-chart {
+  display: flex;
+  flex-wrap: wrap;
+  border: 2px solid #34495e;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+/* This part colors the boxes blue and adds borders */
+.gantt-block {
+  flex: 1;
+  min-width: 60px;
+  text-align: center;
+  background-color: #3498db;
+  color: white;
+  border-right: 1px solid #2c3e50;
+  padding: 15px 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.gantt-block:last-child {
+  border-right: none;
+}
+
+.pid {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.time {
+  font-size: 0.8rem;
+  margin-top: 5px;
+  background: rgba(0,0,0,0.2);
+  padding: 2px 5px;
+  border-radius: 3px;
+}
